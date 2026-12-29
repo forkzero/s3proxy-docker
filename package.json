@@ -29,8 +29,8 @@
     "deps:check": "npm outdated"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.5",
-    "hono": "^4.13.14",
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6",
     "s3proxy": "^5.1.0"
   },
   "devDependencies": {
