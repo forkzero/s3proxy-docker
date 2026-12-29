@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.2](https://github.com/forkzero/s3proxy-docker/compare/v5.0.1...v5.0.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** upgrade hono to 5.0.6 and @hono/node-server to 2.2.0 ([#138](https://github.com/forkzero/s3proxy-docker/issues/138)) ([7425893](https://github.com/forkzero/s3proxy-docker/commit/7425893227b74fa7e4eec9773e12e71196156698))
+
 ## [5.0.1](https://github.com/forkzero/s3proxy-docker/compare/v5.0.0...v5.0.1) (2026-11-01)
 
 
