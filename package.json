@@ -34,7 +34,7 @@
     "s3proxy": "^5.1.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
+    "@biomejs/biome": "^2.6.12",
     "@forkzero/s3-website-test-kit": "^0.5.0",
     "artillery": "^2.0.34"
   },
